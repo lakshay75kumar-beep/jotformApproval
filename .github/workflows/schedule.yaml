@@ -1,4 +1,4 @@
-name: Sync Approval Status Sheet (10 AM IST)
+name: JotformmodificationApprovalStatus(5PM IST)
 
 on:
   workflow_dispatch:
