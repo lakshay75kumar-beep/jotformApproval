@@ -2,6 +2,8 @@ name: Sync Approval Status Sheet (10 AM IST)
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '30 11 * * *'  # Runs at 5:00 PM IST (11:30 AM UTC)
 
 jobs:
   sync-approval-status:
