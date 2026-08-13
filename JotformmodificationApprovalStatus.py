@@ -12,8 +12,8 @@ from requests.exceptions import RequestException
 API_KEY          = os.environ['JOTFORM_API_KEY']
 FORM_ID          = os.environ['JOTFORM_FORM_ID']
 BASE_URL         = os.environ.get('JOTFORM_BASE_URL', 'https://pw.jotform.com/API')
-SPREADSHEET_NAME = os.environ.get('GOOGLE_SHEET_NAME_3', 'JotForm Issue/modification Reporting Form')
-WORKSHEET_NAME   = os.environ.get('GOOGLE_WORKSHEET_NAME_3', 'Approval status')
+SPREADSHEET_NAME = os.environ.get('GOOGLE_SHEET_NAME', 'JotForm Issue/modification Reporting Form')
+WORKSHEET_NAME   = os.environ.get('GOOGLE_WORKSHEET_NAME', 'Approval status')
 CREDENTIALS      = os.environ.get('GOOGLE_CREDENTIALS_JSON', 'credentials.json')
 # Leave unset to auto-detect (see extract_unique_id).
 UNIQUE_ID_FIELD_NAME = os.environ.get('UNIQUE_ID_FIELD_NAME')
